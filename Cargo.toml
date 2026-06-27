@@ -1,0 +1,10 @@
+[package]
+name = "mine_ai"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = "0.14"
+bevy_egui = "0.28"
+noise = "0.9"
+rand = "0.8"
